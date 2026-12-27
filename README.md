@@ -9,4 +9,5 @@ Business Informatics student at the University of Miskolc (graduating February 2
 
 ### Projects
 
+- [churn-prediction-thesis](https://github.com/zeno-havasi/churn-prediction-thesis) – BSc thesis: churn prediction in telecom and banking with four machine learning models (Python, scikit-learn)
 - [customer-churn-sql](https://github.com/zeno-havasi/customer-churn-sql) – SQL analysis of why customers leave
