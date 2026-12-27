@@ -1,11 +1,11 @@
 ## Hi, I'm Zeno
 
-IT helpdesk specialist and Business Informatics student at the University of Miskolc (graduating February 2027), moving into application support and PLM operations.
+Business Informatics student at the University of Miskolc (graduating February 2027) with 2 years of IT helpdesk experience, looking for data analyst roles.
 
-- 2 years of IT helpdesk experience, handling 20–30 tickets per week in ServiceNow
+- Python and SQL for data analysis
+- Customer churn analysis and prediction
 - Regular SAP user (MM, SD)
-- Python and SQL for scripting and data analysis
-- Currently learning Siemens Teamcenter (PLM) and ITIL
+- 2 years of IT helpdesk experience in ServiceNow
 
 ### Projects
 
